@@ -40,7 +40,7 @@ bruteforce-camera-lab/
 ### ▶️ Các bước chạy:
 
 ```bash
-git clone https://github.com/your-user/bruteforce-camera-lab.git
+git clone https://github.com/bananoname/bruteforce-camera-lab.git
 cd bruteforce-camera-lab
 docker-compose up --build
 ```
